@@ -4,7 +4,7 @@
 
 ## Как скачать и запустить
 
-- **macOS 26+ на Apple Silicon (M1 и новее).** Скачайте [Podgoraet-macOS-arm64.zip](https://github.com/makushkinaam/Project-cpp/releases/download/v1.3/Podgoraet-macOS-arm64.zip), распакуйте и откройте `Podgoraet.app`. Qt уже включён в архив.
+- **macOS 26+ на Apple Silicon (M1 и новее).** Готовые сборки размещаются в разделе [Releases](https://github.com/makushkinaam/Project-cpp/releases). Если у вас есть `Podgoraet-macOS-arm64.zip`, распакуйте его и откройте `Podgoraet.app`. Qt уже включён в архив. Собрать приложение самостоятельно можно по инструкции ниже.
 - **Исходники.** На странице репозитория на GitHub нажмите **Code → Download ZIP**. Для запуска на Windows соберите проект по инструкции ниже.
 
 ## Как пользоваться
